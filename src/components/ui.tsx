@@ -36,7 +36,7 @@ export function MoreLink({ to, children }: { to: string; children: ReactNode }) 
 }
 
 export function photoUrl(file: string) {
-  return `/img/${file}`
+  return `${import.meta.env.BASE_URL}img/${file}`
 }
 
 export function Avatar({ player, size = 56, className = '' }: { player: Player; size?: number; className?: string }) {

@@ -137,7 +137,7 @@ export function Home() {
               Voir les offres <ArrowRight size={18} aria-hidden />
             </Link>
           </div>
-          <img src="/img/repere-logo.svg" alt="" className="pointer-events-none absolute -bottom-10 -right-10 hidden size-56 rotate-12 opacity-90 sm:block" />
+          <img src={photoUrl('repere-logo.svg')} alt="" className="pointer-events-none absolute -bottom-10 -right-10 hidden size-56 rotate-12 opacity-90 sm:block" />
         </div>
       </Container>
     </>
