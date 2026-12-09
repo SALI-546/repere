@@ -62,7 +62,7 @@ export type Match = {
 }
 
 const USCN: Equipe = { nom: 'USCN (Cavaliers de Nikki)', court: 'USCN', couleur: '#1f5f8b' }
-const OFMAS: Equipe = { nom: 'OFMAS', court: 'OFMAS', couleur: '#b45309' }
+const OFMAS: Equipe = { nom: 'OFMAS FC', court: 'OFMAS', couleur: '#b45309' }
 const COTON: Equipe = { nom: 'Coton FC', court: 'COTON', couleur: '#1d4ed8' }
 const HORIZON: Equipe = { nom: 'FC Horizon Abomey', court: 'HOR', couleur: '#7c3aed' }
 const COLLINES: Equipe = { nom: 'AS Collines Unies', court: 'ACU', couleur: '#0f766e' }
@@ -72,69 +72,67 @@ const LAGUNE: Equipe = { nom: 'Académie Lagune Bleue', court: 'ALB', couleur: '
 
 export const equipes = { USCN, OFMAS, COTON, HORIZON, COLLINES, LITTORAL, PEPITES, LAGUNE }
 
-const A_COMPLETER = '[Nom à compléter]'
 
 export const players: Player[] = [
   {
-    id: 'joueur-1', nom: A_COMPLETER, reel: true, photo: 'joueur-1.jpg', credit: 'Photo : Luxury Image',
-    numero: 14, poste: 'Milieu offensif', code: 'MOC', club: 'USCN (Cavaliers de Nikki)', ville: 'Nikki',
-    age: 21, pied: 'Droit', taille: '1,78 m',
-    saison: { matchs: 14, buts: 6, passes: 5, minutes: 1148, jaunes: 2, rouges: 0 },
+    id: 'joueur-1', nom: 'Jonas Tossou', reel: true, photo: 'joueur-1.jpg', credit: 'Photo : Luxury Image',
+    numero: 14, poste: 'Attaquant', code: 'BU', club: 'USCN (Cavaliers de Nikki)', ville: 'Nikki',
+    age: 25, pied: 'Droit', taille: '1,78 m',
+    saison: { matchs: 12, buts: 5, passes: 3, minutes: 960, jaunes: 1, rouges: 0 },
     matchs: [
       { match: 'm1', date: '29 nov.', adversaire: 'FC Horizon Abomey', resultat: 'V', score: '2-1', minutes: 90, buts: 1, passes: 1, cartons: 0 },
-      { match: 'm5', date: '22 nov.', adversaire: 'AS Collines Unies', resultat: 'N', score: '1-1', minutes: 90, buts: 0, passes: 1, cartons: 1 },
+      { match: 'm5', date: '22 nov.', adversaire: 'AS Collines Unies', resultat: 'N', score: '1-1', minutes: 90, buts: 1, passes: 0, cartons: 1 },
       { match: 'm6', date: '15 nov.', adversaire: 'Étoile du Littoral', resultat: 'V', score: '3-0', minutes: 78, buts: 2, passes: 0, cartons: 0 },
       { match: 'm7', date: '8 nov.', adversaire: 'OFMAS', resultat: 'D', score: '0-1', minutes: 90, buts: 0, passes: 0, cartons: 0 },
     ],
     parcours: [
-      { saison: '2025-2026', club: 'USCN (Cavaliers de Nikki)', niveau: 'Championnat national' },
-      { saison: '2023-2025', club: 'Académie Lagune Bleue', niveau: 'U19' },
-      { saison: '2020-2023', club: 'Centre de quartier, Nikki', niveau: 'U15 à U17' },
+      { saison: '2024-2026', club: 'USCN (Cavaliers de Nikki)', niveau: 'Championnat national' },
+      { saison: '2021-2024', club: 'Club de quartier, Nikki', niveau: 'Championnat régional' },
     ],
   },
   {
-    id: 'joueur-2', nom: A_COMPLETER, reel: true, photo: 'joueur-2.jpg',
-    numero: 9, poste: 'Avant-centre', code: 'BU', club: 'OFMAS', ville: 'Cotonou',
-    age: 22, pied: 'Droit', taille: '1,83 m',
-    saison: { matchs: 15, buts: 9, passes: 3, minutes: 1210, jaunes: 1, rouges: 0 },
+    id: 'joueur-2', nom: 'Ronald Ramsès Adjatan Koin', reel: true, photo: 'joueur-2.jpg',
+    numero: 22, poste: 'Latéral gauche', code: 'DG', club: 'OFMAS FC', ville: 'Cotonou',
+    age: 22, pied: 'Gauche', taille: '1,76 m',
+    saison: { matchs: 10, buts: 0, passes: 0, minutes: 840, jaunes: 0, rouges: 0 },
     matchs: [
-      { match: 'm3', date: '30 nov.', adversaire: 'AS Collines Unies', resultat: 'V', score: '3-0', minutes: 85, buts: 2, passes: 0, cartons: 0 },
-      { match: 'm7', date: '8 nov.', adversaire: 'USCN', resultat: 'V', score: '1-0', minutes: 90, buts: 1, passes: 0, cartons: 0 },
-      { match: 'm8', date: '1 nov.', adversaire: 'Coton FC', resultat: 'D', score: '1-2', minutes: 90, buts: 1, passes: 0, cartons: 1 },
+      { match: 'm3', date: '30 nov.', adversaire: 'AS Collines Unies', resultat: 'V', score: '3-0', minutes: 90, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm7', date: '8 nov.', adversaire: 'USCN', resultat: 'V', score: '1-0', minutes: 90, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm8', date: '1 nov.', adversaire: 'Coton FC', resultat: 'D', score: '1-2', minutes: 75, buts: 0, passes: 0, cartons: 0 },
     ],
     parcours: [
-      { saison: '2024-2026', club: 'OFMAS', niveau: 'Championnat national' },
-      { saison: '2021-2024', club: 'Académie Les Pépites', niveau: 'U17 à U19' },
+      { saison: '2024-2026', club: 'OFMAS FC', niveau: 'Championnat national' },
+      { saison: '2021-2024', club: 'Académie de quartier, Cotonou', niveau: 'U17 à U19' },
     ],
   },
   {
-    id: 'joueur-3', nom: A_COMPLETER, reel: true, photo: 'joueur-3.jpg', credit: 'Photo : DM Vision',
-    numero: 6, poste: 'Milieu défensif', code: 'MDC', club: '[Club à compléter]', ville: 'Porto-Novo',
-    age: 20, pied: 'Gauche', taille: '1,80 m',
-    saison: { matchs: 12, buts: 1, passes: 4, minutes: 1015, jaunes: 3, rouges: 0 },
+    id: 'joueur-3', nom: 'Sorbour Tottin', reel: true, photo: 'joueur-3.jpg', credit: 'Photo : DM Vision',
+    numero: 27, poste: 'Ailier gauche', code: 'AG', club: 'Espoir de Savalou', ville: 'Savalou',
+    age: 20, pied: 'Droit', taille: '1,74 m',
+    saison: { matchs: 5, buts: 0, passes: 0, minutes: 360, jaunes: 0, rouges: 0 },
     matchs: [
-      { match: 'm2', date: '29 nov.', adversaire: 'Étoile du Littoral', resultat: 'N', score: '1-1', minutes: 90, buts: 0, passes: 1, cartons: 1 },
-      { match: 'm9', date: '21 nov.', adversaire: 'FC Horizon Abomey', resultat: 'V', score: '2-0', minutes: 90, buts: 1, passes: 0, cartons: 0 },
-      { match: 'm10', date: '14 nov.', adversaire: 'Académie Lagune Bleue', resultat: 'V', score: '1-0', minutes: 72, buts: 0, passes: 1, cartons: 0 },
+      { match: 'm9', date: '22 nov.', adversaire: 'FC Horizon Abomey', resultat: 'N', score: '0-0', minutes: 90, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm10', date: '15 nov.', adversaire: 'Académie Lagune Bleue', resultat: 'V', score: '1-0', minutes: 70, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm13', date: '8 nov.', adversaire: 'AS Collines Unies', resultat: 'D', score: '0-2', minutes: 60, buts: 0, passes: 0, cartons: 0 },
     ],
     parcours: [
-      { saison: '2025-2026', club: '[Club à compléter]', niveau: 'Championnat national' },
-      { saison: '2022-2025', club: 'Académie Lagune Bleue', niveau: 'U17 à U19' },
+      { saison: '2025-2026', club: 'Espoir de Savalou', niveau: 'Championnat national' },
+      { saison: '2022-2025', club: 'Centre de formation, Savalou', niveau: 'U17 à U19' },
     ],
   },
   {
-    id: 'joueur-4', nom: A_COMPLETER, reel: true, photo: 'joueur-4.jpg',
-    numero: 4, poste: 'Défenseur central', code: 'DC', club: 'Coton FC', ville: 'Cotonou',
-    age: 23, pied: 'Droit', taille: '1,86 m',
-    saison: { matchs: 16, buts: 2, passes: 1, minutes: 1440, jaunes: 4, rouges: 1 },
+    id: 'joueur-4', nom: 'Tedi Atchou', reel: true, photo: 'joueur-4.jpg',
+    numero: 23, poste: 'Latéral gauche', code: 'DG', club: 'Coton FC', ville: 'Cotonou',
+    age: 22, pied: 'Gauche', taille: '1,80 m',
+    saison: { matchs: 10, buts: 0, passes: 0, minutes: 870, jaunes: 0, rouges: 0 },
     matchs: [
-      { match: 'm2', date: '29 nov.', adversaire: 'Étoile du Littoral', resultat: 'N', score: '1-1', minutes: 90, buts: 1, passes: 0, cartons: 0 },
-      { match: 'm8', date: '1 nov.', adversaire: 'OFMAS', resultat: 'V', score: '2-1', minutes: 90, buts: 0, passes: 1, cartons: 1 },
-      { match: 'm11', date: '25 oct.', adversaire: 'AS Collines Unies', resultat: 'V', score: '1-0', minutes: 90, buts: 1, passes: 0, cartons: 0 },
+      { match: 'm2', date: '29 nov.', adversaire: 'Étoile du Littoral', resultat: 'N', score: '1-1', minutes: 90, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm8', date: '1 nov.', adversaire: 'OFMAS', resultat: 'V', score: '2-1', minutes: 90, buts: 0, passes: 0, cartons: 0 },
+      { match: 'm11', date: '25 oct.', adversaire: 'AS Collines Unies', resultat: 'V', score: '1-0', minutes: 90, buts: 0, passes: 0, cartons: 0 },
     ],
     parcours: [
       { saison: '2023-2026', club: 'Coton FC', niveau: 'Championnat national' },
-      { saison: '2020-2023', club: 'Étoile du Littoral', niveau: 'U19 et réserve' },
+      { saison: '2020-2023', club: 'Centre de formation, Cotonou', niveau: 'U17 à U19' },
     ],
   },
   fictif('p5', 'Rodrigue Akplogan', 1, 'Gardien', 'G', 'FC Horizon Abomey', 'Abomey', 24, 'Droit', '1,88 m', [13, 0, 0, 1170, 1, 0]),
@@ -188,9 +186,9 @@ export const matches: Match[] = [
     evenements: [
       { minute: 23, type: 'but', equipe: 'ext', joueur: 'Ismaël Dossou' },
       { minute: 40, type: 'jaune', equipe: 'dom', joueur: 'Valentin O.' },
-      { minute: 69, type: 'but', equipe: 'dom', joueur: 'joueur-4', passeur: 'Gilles A.' },
+      { minute: 69, type: 'but', equipe: 'dom', joueur: 'Edgar H.', passeur: 'Gilles A.' },
     ],
-    compoDom: [c('Patrice M.', 1), c('Valentin O.', 2), c('Joueur 4', 4, 'joueur-4'), c('Elie S.', 5), c('Jonas F.', 3), c('Gilles A.', 8), c('Narcisse D.', 6), c('Mathieu K.', 10), c('Rufin Z.', 7), c('Edgar H.', 9), c('Sylvain B.', 11)],
+    compoDom: [c('Patrice M.', 1), c('Valentin O.', 2), c('Elie S.', 4), c('Jonas F.', 5), c('Joueur 4', 23, 'joueur-4'), c('Gilles A.', 8), c('Narcisse D.', 6), c('Mathieu K.', 10), c('Rufin Z.', 7), c('Edgar H.', 9), c('Sylvain B.', 11)],
     compoExt: [c('Thierry N.', 16), c('Côme A.', 2), c('Jacob E.', 4), c('Rolland T.', 5), c('Isaac M.', 3), c('Lucien P.', 6), c('Ange G.', 8), c('Ismaël Dossou', 7, 'p7'), c('Marius V.', 10), c('Hugues C.', 9), c('Pascal W.', 11)],
     bancDom: [c('Adrien L.', 14), c('Victorien O.', 15)],
     bancExt: [c('Serge K.', 13), c('Bruno D.', 17)],
@@ -199,13 +197,13 @@ export const matches: Match[] = [
     id: 'm3', competition: 'Championnat national', journee: '12e journée', date: 'Dimanche 30 novembre 2026', heure: '16 h 00',
     terrain: 'Stade de l\'Amitié, Cotonou', dom: OFMAS, ext: COLLINES, score: [3, 0],
     evenements: [
-      { minute: 11, type: 'but', equipe: 'dom', joueur: 'joueur-2', passeur: 'Constant E.' },
+      { minute: 11, type: 'but', equipe: 'dom', joueur: 'Léon D.', passeur: 'Constant E.' },
       { minute: 45, type: 'jaune', equipe: 'ext', joueur: 'p12' },
-      { minute: 58, type: 'but', equipe: 'dom', joueur: 'joueur-2' },
-      { minute: 85, type: 'remplacement', equipe: 'dom', joueur: 'joueur-2', entrant: 'Achille R.' },
+      { minute: 58, type: 'but', equipe: 'dom', joueur: 'Martial O.', passeur: 'Hilaire K.' },
+      { minute: 85, type: 'remplacement', equipe: 'dom', joueur: 'Martial O.', entrant: 'Achille R.' },
       { minute: 90, type: 'but', equipe: 'dom', joueur: 'Achille R.', passeur: 'Constant E.' },
     ],
-    compoDom: [c('Firmin G.', 1), c('Désiré T.', 2), c('Octave B.', 4), c('Rémi A.', 5), c('Yannick S.', 3), c('Constant E.', 8), c('Paterne H.', 6), c('Léon D.', 10), c('Hilaire K.', 7), c('Joueur 2', 9, 'joueur-2'), c('Martial O.', 11)],
+    compoDom: [c('Firmin G.', 1), c('Désiré T.', 2), c('Octave B.', 4), c('Rémi A.', 5), c('Joueur 2', 22, 'joueur-2'), c('Constant E.', 8), c('Paterne H.', 6), c('Léon D.', 10), c('Hilaire K.', 7), c('Yannick S.', 11), c('Martial O.', 9)],
     compoExt: [c('Bertin F.', 1), c('Emile C.', 2), c('Gaston V.', 4), c('Igor M.', 5), c('Jordan P.', 3), c('Kevin L.', 6), c('Marcel Q.', 8), c('Fawaz Tchabi', 11, 'p6'), c('Noël Z.', 10), c('Lionel Zinsou-Bodé', 19, 'p12'), c('Omar S.', 7)],
     bancDom: [c('Achille R.', 18), c('Basile N.', 12)],
     bancExt: [c('Roméo T.', 14), c('Sami D.', 15)],

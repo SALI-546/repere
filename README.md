@@ -2,7 +2,7 @@
 
 Prototype de démonstration de **Repéré**, « le passeport du joueur béninois », préparé pour le dossier NEXT IMPACT (Sèmè City).
 
-Toutes les statistiques sont fictives. Les quatre joueurs réels n'ont pas encore de nom : il se remplit dans `src/data/demo.ts` (champ `nom`, valeur `[Nom à compléter]`).
+Les quatre joueurs avec photo sont réels (Jonas Tossou, Ronald Ramsès Adjatan Koin, Sorbour Tottin, Tedi Atchou) : nom, poste, club, numéro et âge viennent d'eux. Les matchs, les autres joueurs et une partie des statistiques sont fictifs. Tout se modifie dans `src/data/demo.ts`.
 
 ## Lancer le projet
 

@@ -100,7 +100,7 @@ function BottomNav() {
 function DemoNotice() {
   return (
     <p className="fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-30 bg-ink/90 py-1 text-center text-[11px] font-medium text-white/85 lg:bottom-0">
-      Prototype de démonstration : les statistiques sont fictives.
+      Prototype de démonstration : matchs et une partie des stats fictifs.
     </p>
   )
 }
