@@ -30,7 +30,7 @@ export function Home() {
           className="absolute inset-0 h-full w-full object-cover object-[18%_20%] opacity-45 lg:left-auto lg:w-[56%] lg:object-[8%_15%] lg:opacity-100"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-pitch-deep via-pitch-deep/75 to-pitch-deep/30 lg:bg-gradient-to-r lg:from-pitch-deep lg:from-[45%] lg:via-pitch-deep/55 lg:via-[62%] lg:to-transparent" />
-        <Container className="relative grid gap-10 pb-10 pt-24 sm:pt-28 lg:grid-cols-[1.15fr_1fr] lg:pb-20 lg:pt-20">
+        <Container className="relative grid grid-cols-[minmax(0,1fr)] gap-10 pb-10 pt-24 sm:pt-28 lg:grid-cols-[1.15fr_1fr] lg:pb-20 lg:pt-20">
           <div>
             <VerifiedBadge onDark />
             <h1 className="display mt-5 text-[2.9rem] sm:text-6xl lg:text-[5.2rem]">
@@ -41,7 +41,7 @@ export function Home() {
             <p className="mt-5 max-w-md text-base leading-relaxed text-white/85 sm:text-lg">
               Le passeport du joueur béninois : une fiche avec tes vraies statistiques, notées au bord du terrain, que tu partages en un message.
             </p>
-            <form onSubmit={submit} role="search" className="mt-7 flex max-w-lg items-center gap-2 rounded-full bg-white p-1.5 shadow-lift">
+            <form onSubmit={submit} role="search" className="mt-7 flex w-full max-w-lg items-center gap-2 rounded-full bg-white p-1.5 shadow-lift">
               <Search size={20} className="ml-3 shrink-0 text-muted" aria-hidden />
               <label htmlFor="q" className="sr-only">Rechercher un joueur</label>
               <input
@@ -51,11 +51,11 @@ export function Home() {
                 placeholder="Nom, club ou poste"
                 className="min-h-11 min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-muted"
               />
-              <button className="min-h-11 shrink-0 rounded-full bg-gold px-5 font-display text-sm font-extrabold text-ink transition hover:bg-gold-dark">
+              <button className="min-h-11 shrink-0 rounded-full bg-gold px-4 font-display sm:px-5 text-sm font-extrabold text-ink transition hover:bg-gold-dark">
                 Chercher
               </button>
             </form>
-            <dl className="mt-8 flex items-end gap-8 text-white">
+            <dl className="mt-8 grid max-w-md grid-cols-3 items-end gap-4 text-white sm:gap-8">
               <HeroStat value={`${players.length}`} label="joueurs suivis" />
               <HeroStat value={`${matches.length}`} label="matchs notés ce week-end" />
               <HeroStat value="100 %" label="stats vérifiées" />

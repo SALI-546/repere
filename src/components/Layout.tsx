@@ -57,7 +57,8 @@ function Header() {
             to="/pro"
             className="inline-flex min-h-11 items-center rounded-full bg-ink px-4 text-sm font-semibold text-white transition hover:bg-pitch-dark"
           >
-            Académies & pros
+            <span className="sm:hidden">Pros</span>
+            <span className="hidden sm:inline">Académies & pros</span>
           </Link>
         </div>
       </Container>

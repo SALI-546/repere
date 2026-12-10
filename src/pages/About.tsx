@@ -9,8 +9,8 @@ const mission = [
 ]
 
 const equipe = [
-  { nom: '[NOM DU PORTEUR]', role: 'Porteur du projet', bio: 'Pilote le produit, les partenariats et le déploiement.' },
-  { nom: 'NONGNI Karl', role: 'Cofondateur, football', bio: 'Ancien joueur du championnat au Bénin et au Gabon. Connaît les terrains, les clubs et les académies.' },
+  { nom: 'AÏHOUNDE Kanthénaï Brice Maolo', role: 'Porteur du projet', bio: 'Enseignant et ancien joueur d’Adjidja FC.' },
+  { nom: 'NONGNI Karl', role: 'Expert football', bio: 'Ancien joueur du championnat au Bénin et au Gabon. Connaît les terrains, les clubs et les académies.' },
 ]
 
 export function About() {
@@ -32,7 +32,7 @@ export function About() {
         {equipe.map((p) => (
           <div key={p.nom} className="card flex gap-4 p-6">
             <span className="grid size-16 shrink-0 place-items-center rounded-full bg-pitch font-display text-xl font-black text-white">
-              {p.nom.startsWith('[') ? '?' : p.nom.split(' ').map((w) => w[0]).join('')}
+              {p.nom.startsWith('[') ? '?' : p.nom.split(' ').slice(0, 2).map((w) => w[0]).join('')}
             </span>
             <div>
               <p className="font-display text-lg font-extrabold">{p.nom}</p>
