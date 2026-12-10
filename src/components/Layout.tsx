@@ -119,7 +119,7 @@ function Footer() {
             </div>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed">
-            Des fiches de joueurs béninois avec des statistiques notées au bord du terrain, à partager en un geste.
+            Des fiches de joueurs locaux béninois avec des statistiques notées au bord du terrain, à partager en un geste.
           </p>
         </div>
         <FooterCol

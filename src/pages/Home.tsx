@@ -11,7 +11,7 @@ const steps = [
 ]
 
 export function Home() {
-  usePageMeta('Le passeport du joueur béninois', 'Montre ton jeu, fais-toi repérer : des fiches joueurs avec des statistiques vérifiées au bord du terrain.')
+  usePageMeta('Le passeport du joueur local béninois', 'Montre ton jeu, fais-toi repérer : des fiches joueurs avec des statistiques vérifiées au bord du terrain.')
   const navigate = useNavigate()
   const [q, setQ] = useState('')
   const star = players[0]
@@ -39,7 +39,7 @@ export function Home() {
               <span className="text-gold">Fais-toi repérer.</span>
             </h1>
             <p className="mt-5 max-w-md text-base leading-relaxed text-white/85 sm:text-lg">
-              Le passeport du joueur béninois : une fiche avec tes vraies statistiques, notées au bord du terrain, que tu partages en un message.
+              Le passeport du joueur local béninois : une fiche avec tes vraies statistiques, notées au bord du terrain, que tu partages en un message.
             </p>
             <form onSubmit={submit} role="search" className="mt-7 flex w-full max-w-lg items-center gap-2 rounded-full bg-white p-1.5 shadow-lift">
               <Search size={20} className="ml-3 shrink-0 text-muted" aria-hidden />

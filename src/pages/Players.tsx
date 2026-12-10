@@ -14,7 +14,7 @@ const lignes = [
 const norm = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
 
 export function Players() {
-  usePageMeta('Joueurs', 'Cherche un joueur béninois par nom, club ou poste et consulte ses statistiques vérifiées.')
+  usePageMeta('Joueurs', 'Cherche un joueur local béninois par nom, club ou poste et consulte ses statistiques vérifiées.')
   const [params, setParams] = useSearchParams()
   const q = params.get('q') ?? ''
   const ligne = lignes.find((l) => l.key === params.get('ligne')) ?? lignes[0]

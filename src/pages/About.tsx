@@ -14,7 +14,7 @@ const equipe = [
 ]
 
 export function About() {
-  usePageMeta('À propos', 'La mission de Repéré et l’équipe qui construit le passeport du joueur béninois.')
+  usePageMeta('À propos', 'La mission de Repéré et l’équipe qui construit le passeport du joueur local béninois.')
   return (
     <Container className="py-10">
       <p className="text-xs font-bold uppercase tracking-[0.14em] text-pitch">À propos</p>
