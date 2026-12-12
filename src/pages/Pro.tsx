@@ -10,7 +10,7 @@ const offres = [
 ]
 
 export function Pro() {
-  usePageMeta('Académies et organisateurs', 'Feuille de match numérique, résultats en direct et visibilité des joueurs : les offres Repéré pour académies et organisateurs.')
+  usePageMeta('Académies et organisateurs', 'Feuille de match numérique, résultats en direct et visibilité des joueurs : les offres Repéré Foot pour académies et organisateurs.')
   const [sent, setSent] = useState(false)
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -57,7 +57,7 @@ export function Pro() {
       <Container className="mt-14 grid gap-8 lg:grid-cols-[1fr_1.1fr]">
         <div>
           <h2 className="text-2xl font-extrabold sm:text-3xl">Parlons de votre saison</h2>
-          <p className="mt-2 text-muted">Laissez vos coordonnées, l’équipe Repéré vous rappelle.</p>
+          <p className="mt-2 text-muted">Laissez vos coordonnées, l’équipe Repéré Foot vous rappelle.</p>
           <ul className="mt-6 space-y-3 text-[15px]">
             <li className="flex gap-3"><Radio className="shrink-0 text-pitch" size={20} aria-hidden /> Un correspondant formé sur vos matchs</li>
             <li className="flex gap-3"><Eye className="shrink-0 text-pitch" size={20} aria-hidden /> Vos joueurs visibles dès le premier match</li>

@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { Container, usePageMeta } from '../components/ui'
 
 export function NotFound() {
-  usePageMeta('Page introuvable', 'Cette page n’existe pas sur Repéré.')
+  usePageMeta('Page introuvable', 'Cette page n’existe pas sur Repéré Foot.')
   return (
     <Container className="py-24 text-center">
       <p className="display text-7xl text-pitch">Hors-jeu</p>

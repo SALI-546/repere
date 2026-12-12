@@ -1,6 +1,6 @@
-# Repéré
+# Repéré Foot
 
-Prototype de démonstration de **Repéré**, « le passeport du joueur local béninois », préparé pour le dossier NEXT IMPACT (Sèmè City).
+Prototype de démonstration de **Repéré Foot**, « le passeport du joueur local béninois », préparé pour le dossier NEXT IMPACT (Sèmè City).
 
 Les quatre joueurs avec photo sont réels (Jonas Tossou, Ronald Ramsès Adjatan Koin, Sorbour Tottin, Tedi Atchou) : nom, poste, club, numéro et âge viennent d'eux. Les matchs, les autres joueurs et une partie des statistiques sont fictifs. Tout se modifie dans `src/data/demo.ts`.
 

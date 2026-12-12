@@ -3,18 +3,18 @@ import { Container, usePageMeta } from '../components/ui'
 const mission = [
   'Au Bénin, des milliers de jeunes jouent chaque week-end sans que personne ne garde trace de leur jeu.',
   'Les recruteurs n’ont ni chiffres fiables ni vidéos pour les découvrir.',
-  'Repéré envoie un correspondant au bord du terrain : il note chaque but, passe et carton.',
+  'Repéré Foot envoie un correspondant au bord du terrain : il note chaque but, passe et carton.',
   'Chaque joueur obtient une fiche vérifiée, son passeport de footballeur.',
   'Il la partage en un message WhatsApp, et son talent voyage plus loin que son quartier.',
 ]
 
 const equipe = [
-  { nom: 'AÏHOUNDE Kanthénaï Brice Maolo', role: 'Porteur du projet', bio: 'Enseignant et ancien joueur d’Adjidja FC.' },
+  { nom: 'AÏHOUNDE Kantchénaï Brice Maolo', role: 'Porteur du projet', bio: 'Enseignant et ancien joueur d’Adjidja FC.' },
   { nom: 'NONGNI Karl', role: 'Expert football', bio: 'Ancien joueur du championnat au Bénin et au Gabon. Connaît les terrains, les clubs et les académies.' },
 ]
 
 export function About() {
-  usePageMeta('À propos', 'La mission de Repéré et l’équipe qui construit le passeport du joueur local béninois.')
+  usePageMeta('À propos', 'La mission de Repéré Foot et l’équipe qui construit le passeport du joueur local béninois.')
   return (
     <Container className="py-10">
       <p className="text-xs font-bold uppercase tracking-[0.14em] text-pitch">À propos</p>

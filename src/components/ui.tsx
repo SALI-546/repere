@@ -5,7 +5,7 @@ import { initiales, type Match, type Player, type Poste } from '../data/demo'
 
 export function usePageMeta(title: string, description: string) {
   useEffect(() => {
-    document.title = `${title} · Repéré`
+    document.title = `${title} · Repéré Foot`
     document.querySelector('meta[name="description"]')?.setAttribute('content', description)
   }, [title, description])
 }

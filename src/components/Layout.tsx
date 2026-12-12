@@ -28,8 +28,8 @@ function Header() {
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between gap-4">
-        <Link to="/" className="flex min-h-11 items-center" aria-label="Repéré, accueil">
-          <img src={photoUrl('repere-logo-horizontal.svg')} alt="Repéré" width={147} height={44} className="h-10 w-auto sm:h-11" />
+        <Link to="/" className="flex min-h-11 items-center" aria-label="Repéré Foot, accueil">
+          <img src={photoUrl('repere-logo-horizontal.svg')} alt="Repéré Foot" width={180} height={44} className="h-10 w-auto sm:h-11" />
         </Link>
         <nav aria-label="Menu principal" className="hidden items-center gap-1 lg:flex">
           {[...main, { to: '/a-propos', label: 'À propos' }].map((l) => (
@@ -114,7 +114,7 @@ function Footer() {
           <div className="flex items-center gap-3">
             <img src={photoUrl('repere-logo.svg')} alt="" width={44} height={44} className="size-11 rounded-xl" />
             <div>
-              <p className="font-display text-2xl font-extrabold text-white">Repéré</p>
+              <p className="font-display text-2xl font-extrabold text-white">Repéré Foot</p>
               <p className="text-xs font-semibold tracking-[0.12em] text-gold">LE PASSEPORT DU JOUEUR</p>
             </div>
           </div>
@@ -131,7 +131,7 @@ function Footer() {
           ]}
         />
         <FooterCol
-          title="Repéré"
+          title="Repéré Foot"
           links={[
             ['/pro', 'Académies et organisateurs'],
             ['/a-propos', 'À propos'],

@@ -15,11 +15,11 @@ export function PlayerPage() {
 }
 
 function Fiche({ p }: { p: Player }) {
-  usePageMeta(`#${p.numero} ${p.nom}, ${p.poste}`, `Fiche Repéré : ${p.poste} à ${p.club}, ${p.saison.buts} buts et ${p.saison.passes} passes décisives cette saison. Stats vérifiées.`)
+  usePageMeta(`#${p.numero} ${p.nom}, ${p.poste}`, `Fiche Repéré Foot : ${p.poste} à ${p.club}, ${p.saison.buts} buts et ${p.saison.passes} passes décisives cette saison. Stats vérifiées.`)
   const [tab, setTab] = useState<Tab>('stats')
   const [contact, setContact] = useState(false)
   const url = `${window.location.origin}${import.meta.env.BASE_URL}joueur/${p.id}`
-  const message = `Voici ma fiche Repéré : ${p.nom}, ${p.poste.toLowerCase()} (${p.club}). Cette saison : ${p.saison.buts} buts et ${p.saison.passes} passes décisives, stats vérifiées. ${url}`
+  const message = `Voici ma fiche Repéré Foot : ${p.nom}, ${p.poste.toLowerCase()} (${p.club}). Cette saison : ${p.saison.buts} buts et ${p.saison.passes} passes décisives, stats vérifiées. ${url}`
   const s = p.saison
 
   return (
